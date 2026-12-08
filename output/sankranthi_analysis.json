@@ -1,0 +1,285 @@
+{
+    "festival": "Sankranthi / Pongal 2027",
+    "states": [
+        {
+            "state": "Andhra Pradesh",
+            "business_regions": [
+                "Vijayawada-Guntur (Wholesale textile, APMC chili & grain markets)",
+                "East & West Godavari - Kakinada, Rajahmundry, Bhimavaram (Paddy, aquaculture, flower markets, cockfight regional tourism)",
+                "Visakhapatnam (Urban retail, gold jewellery, consumer electronics hub)",
+                "Tirupati (Religious tourism, confectionery, textile retail)",
+                "Kurnool-Anantapur (Groundnut, cotton, and pulses trade yards)"
+            ],
+            "cultural_insights": [
+                "Four-day celebrations comprising Bhogi, Makara Sankranti, Kanuma, and Mukkanuma.",
+                "Traditional rituals including Bhogi bonfires, elaborate floral/powder Muggulu, Haridasu performances, and Gangireddu procession.",
+                "Kanuma day dedicated to bovine worship and rural community feast gatherings.",
+                "High cultural enthusiasm driving rural-urban travel and traditional entertainment like cockfights in Godavari districts."
+            ],
+            "harvesting_insights": [
+                "Peak Rabi paddy harvesting across the Krishna and Godavari river delta belts.",
+                "Major seasonal arrivals of Guntur red chilies, sugarcane, and fresh turmeric in APMC market yards.",
+                "Harvest of seasonal fruits, flowers, and aquaculture yield aligning with peak festival demand."
+            ],
+            "business_trends": [
+                "Surge in Mangalagiri, Uppada, and Dharmavaram handloom saree sales.",
+                "High volume sales of gold jewellery and consumer durables prior to the festival.",
+                "Increased demand for traditional sweets like Ariselu, Pootharekulu, and local dairy products.",
+                "Inter-city and intra-state passenger transportation spikes dramatically during the week."
+            ],
+            "data_sources": [
+                {
+                    "website": "AGMARKNET (Directorate of Marketing & Inspection)",
+                    "url": "https://agmarknet.gov.in",
+                    "data_type": "Agricultural commodity wholesale prices and arrival volumes",
+                    "relevance": "Provides price trends for paddy, chili, and pulses in Guntur and Vijayawada mandis."
+                },
+                {
+                    "website": "Andhra Pradesh Marketing Department",
+                    "url": "https://marketfed.ap.gov.in",
+                    "data_type": "State agricultural marketing yards data and MSP procurement updates",
+                    "relevance": "Tracks state-level harvest arrivals and market yard operational status."
+                },
+                {
+                    "website": "Andhra Pradesh Tourism Development Corporation",
+                    "url": "https://aptourism.gov.in",
+                    "data_type": "Tourism packages, hotel occupancy, and regional festival events",
+                    "relevance": "Monitors tourism inflow into Konaseema, Tirupati, and Visakhapatnam during Sankranthi."
+                }
+            ],
+            "cultural_sentiment": "Positive",
+            "business_sentiment": "Positive",
+            "harvesting_sentiment": "Positive",
+            "confidence_score": 0.85,
+            "evidence": [
+                "Consistent historical trends showing maximum retail and apparel turnover during the Sankranthi season in Andhra Pradesh.",
+                "Delta paddy harvests typically yield robust seasonal income for rural households, boosting festive liquidity."
+            ]
+        },
+        {
+            "state": "Telangana",
+            "business_regions": [
+                "Hyderabad-Secunderabad (Urban retail corridors: Madhapur, Begum Bazar, Koti, Somajiguda jewellery market)",
+                "Warangal (Cotton and paddy agricultural market yard)",
+                "Nizamabad (Turmeric, paddy, and sugarcane market center)",
+                "Khammam (Chili trading hubs and regional agricultural markets)",
+                "Karimnagar (Silver filigree crafts, handlooms, and paddy processing hubs)"
+            ],
+            "cultural_insights": [
+                "Extensive kite-flying culture (Patang Utsav) across urban and semi-urban areas.",
+                "Bhogi bonfires and traditional Muggulu competitions in residential neighborhoods.",
+                "Distribution of traditional festive delicacies such as Sakinalu and Ariselu.",
+                "Significant outward migration of people from Hyderabad returning to rural ancestral hometowns."
+            ],
+            "harvesting_insights": [
+                "Harvest of Paddy (Kharif/Rabi cycle transitions) in canal-irrigated command areas.",
+                "Arrival of cotton picking yields and early chili crops in Khammam and Warangal APMCs.",
+                "Sugarcane crushing operations in Nizamabad and Medak districts."
+            ],
+            "business_trends": [
+                "Peak sales for kite manufacturers, thread (manjha) vendors, and paper craft industries.",
+                "High consumer spending on readymade garments, gold jewellery, and home appliances in the Hyderabad metro area.",
+                "Surge in demand for inter-state travel buses and personal fuel consumption for rural holiday transit.",
+                "High demand for sesame seeds, jaggery, and rice flour for local festive confectionery."
+            ],
+            "data_sources": [
+                {
+                    "website": "National Agriculture Market (e-NAM)",
+                    "url": "https://www.enam.gov.in",
+                    "data_type": "Online commodity trading data and mandi price discovery",
+                    "relevance": "Captures real-time price trends for cotton, turmeric, and paddy in Warangal and Nizamabad APMCs."
+                },
+                {
+                    "website": "Telangana Agricultural Marketing Department",
+                    "url": "https://marketing.telangana.gov.in",
+                    "data_type": "Market fee collection, arrivals, and price statistics",
+                    "relevance": "Provides official trade statistics for major agricultural yards across Telangana."
+                },
+                {
+                    "website": "Telangana Tourism",
+                    "url": "https://www.telanganatourism.gov.in",
+                    "data_type": "Cultural event announcements and destination booking insights",
+                    "relevance": "Tracks state-organized kite festivals and regional cultural tourism."
+                }
+            ],
+            "cultural_sentiment": "Positive",
+            "business_sentiment": "Positive",
+            "harvesting_sentiment": "Neutral",
+            "confidence_score": 0.82,
+            "evidence": [
+                "Urban retail centers in Hyderabad record annual sales peaks around Sankranthi.",
+                "Agricultural income is stable though subject to regional reservoir storage levels preceding the harvest."
+            ]
+        },
+        {
+            "state": "Tamil Nadu",
+            "business_regions": [
+                "Chennai (Retail mega-hubs: T. Nagar, George Town wholesale market, Purasawalkam)",
+                "Coimbatore (Textiles, readymade garments, eco-tourism, retail)",
+                "Madurai (Jasmine flower markets, cattle markets for Jallikattu, apparel retail)",
+                "Erode-Salem (Turmeric trade hub, textile processing, dairy production)",
+                "Thanjavur-Delta Region (Rice milling, agricultural produce, sugarcane harvesting)"
+            ],
+            "cultural_insights": [
+                "Thai Pongal as the primary thanksgiving harvest festival centered around cooking sweet Pongal in clay pots.",
+                "Mattu Pongal celebrations focusing on cattle worship, decorations, and traditional Jallikattu bull-taming events in Madurai (Alanganallur, Palamedu).",
+                "Kaanum Pongal family outings to beaches, parks, and regional tourist destinations.",
+                "Customary exchange of sugarcane, turmeric plants, and fresh rice."
+            ],
+            "harvesting_insights": [
+                "Harvest of the primary Samba and Thaladi paddy crops in the Cauvery delta region.",
+                "Peak harvesting and nationwide distribution of whole sugarcane stalks.",
+                "Harvesting of fresh green turmeric plants and coconut yields."
+            ],
+            "business_trends": [
+                "Massive seasonal boom in traditional silk sarees (Kanchipuram), veshtis, and readymade festive clothing.",
+                "High seasonal demand for mud pots, sugarcane, turmeric leaves, and jaggery.",
+                "Jewellery stores experience increased footprint for auspicious Thai month purchases.",
+                "Surge in state transport services, private travel buses, and hospitality bookings for Jallikattu tourism."
+            ],
+            "data_sources": [
+                {
+                    "website": "Tamil Nadu Agricultural Marketing Board",
+                    "url": "https://www.tbagris.tn.gov.in",
+                    "data_type": "Mandi prices, regulated market statistics, and crop arrival info",
+                    "relevance": "Monitors sugarcane, paddy, and turmeric trading across delta and inland districts."
+                },
+                {
+                    "website": "Tamil Nadu Tourism Development Corporation (TTDC)",
+                    "url": "https://www.ttdconline.com",
+                    "data_type": "Event tourism schedules, accommodation bookings, and cultural itineraries",
+                    "relevance": "Tracks tourist arrivals and events for Pongal and Jallikattu venues in Madurai."
+                },
+                {
+                    "website": "AGMARKNET (Tamil Nadu Node)",
+                    "url": "https://agmarknet.gov.in",
+                    "data_type": "Daily wholesale commodity pricing data",
+                    "relevance": "Provides price updates for key Pongal commodities such as jaggery, rice, and pulses."
+                }
+            ],
+            "cultural_sentiment": "Positive",
+            "business_sentiment": "Positive",
+            "harvesting_sentiment": "Positive",
+            "confidence_score": 0.88,
+            "evidence": [
+                "Pongal represents the largest retail and agricultural shopping season of the year in Tamil Nadu.",
+                "Samba harvest arrivals traditionally inject substantial liquidity into the rural economy."
+            ]
+        },
+        {
+            "state": "Kerala",
+            "business_regions": [
+                "Kochi / Ernakulam (Retail centers: Broadway, MG Road, gold jewellery hubs)",
+                "Thiruvananthapuram (Retail, sweets, city festival commerce)",
+                "Palakkad (Rice mills, agricultural markets, cattle border trade)",
+                "Kozhikode (Malabar spice trade, confectioneries, retail apparel)",
+                "Wayanad & Idukki (Plantation crops, spices, eco-tourism centers)"
+            ],
+            "cultural_insights": [
+                "Coincides with the peak Makaravilakku festival at Sabarimala, drawing millions of pilgrims.",
+                "Makara Sankranti observed with special pujas in border temples and Tamil-speaking pockets.",
+                "Makarachooral and local harvest thanksgiving rituals in agrarian villages."
+            ],
+            "harvesting_insights": [
+                "Mundakan (second crop) paddy harvest in Palakkad and Kuttanad regions.",
+                "Ongoing pepper, cardamom, and spice harvesting in high-range plantation districts.",
+                "Seasonal harvesting of raw bananas, plantain leaves, and coconuts."
+            ],
+            "business_trends": [
+                "Major boost to pilgrimage tourism, transport, and hospitality sectors due to Sabarimala season.",
+                "Gold jewellery and apparel retail remain steady in urban hubs such as Kochi and Kozhikode.",
+                "High local demand for traditional Malabar confectionery, spices, and coconut products."
+            ],
+            "data_sources": [
+                {
+                    "website": "Department of Agriculture Development and Farmers' Welfare, Kerala",
+                    "url": "https://keralaagriculture.gov.in",
+                    "data_type": "Agricultural schemes, crop yield estimates, and paddy procurement updates",
+                    "relevance": "Provides data on Mundakan paddy harvest yields and state procurement operations."
+                },
+                {
+                    "website": "Kerala Tourism",
+                    "url": "https://www.keralatourism.org",
+                    "data_type": "Tourism arrivals, pilgrimage travel updates, and cultural event directories",
+                    "relevance": "Tracks visitor volumes during the Sabarimala Makaravilakku season and eco-tourism."
+                },
+                {
+                    "website": "AGMARKNET Kerala",
+                    "url": "https://agmarknet.gov.in",
+                    "data_type": "Spices and food grain wholesale price tracking",
+                    "relevance": "Monitors wholesale prices for rice, banana, coconut, and spices in Kerala mandis."
+                }
+            ],
+            "cultural_sentiment": "Positive",
+            "business_sentiment": "Neutral",
+            "harvesting_sentiment": "Neutral",
+            "confidence_score": 0.79,
+            "evidence": [
+                "Sabarimala pilgrimage drives significant transient commercial activity.",
+                "General retail trade remains stable, though Sankranti is secondary to Vishu and Onam in overall retail scale."
+            ]
+        },
+        {
+            "state": "Karnataka",
+            "business_regions": [
+                "Bengaluru (Chickpet wholesale market, Commercial Street, Jayanagar jewellery hubs)",
+                "Mysuru (Handloom silks, Mysore Pak confectionery, cultural tourism)",
+                "Mandya (Sugarcane manufacturing, jaggery APMCs, paddy processing)",
+                "Hubballi-Dharwad (North Karnataka APMCs for pulses, cotton, and groundnut)",
+                "Hassan & Tumakuru (Coconut, copra, oilseed processing, rural markets)"
+            ],
+            "cultural_insights": [
+                "Customary distribution of 'Ellu-Bella' (mix of white sesame seeds, fried gram, dried coconut, and jaggery) among friends and family.",
+                "Tradition of 'Ellu Nirodhu' and displaying decorative artwork at homes.",
+                "Rural practice of 'Kichchu Payisodu' (cows jumping over controlled fire) in Mandya, Mysuru, and Bengaluru Rural districts."
+            ],
+            "harvesting_insights": [
+                "Peak sugarcane harvesting and active jaggery (Bella) production in Mandya and Belagavi belts.",
+                "Ragi and Kharif/Rabi paddy harvest consolidation in southern Karnataka plains.",
+                "Arrival of sesame seeds, groundnuts, and red gram in APMCs."
+            ],
+            "business_trends": [
+                "High seasonal trade volume for white sesame seeds, jaggery, groundnuts, and sugarcane.",
+                "Strong sales of traditional Mysore silk sarees and festival wear across urban retail hubs.",
+                "Consumer electronics, home furnishings, and personal vehicle purchases in Bengaluru and Mysuru.",
+                "Inter-district travel spikes along Bengaluru-Mysuru and North Karnataka corridors."
+            ],
+            "data_sources": [
+                {
+                    "website": "Krishi Marata Vahini (Karnataka State Agricultural Marketing Board)",
+                    "url": "https://www.krishimaratavahini.kar.nic.in",
+                    "data_type": "Real-time mandi prices, arrival quantities, and commodity trends across Karnataka APMCs",
+                    "relevance": "Provides price trends for jaggery, sesame, groundnut, and sugarcane in Mandya and Hubballi."
+                },
+                {
+                    "website": "National Agriculture Market (e-NAM)",
+                    "url": "https://www.enam.gov.in",
+                    "data_type": "Mandi price discovery and electronic trading analytics",
+                    "relevance": "Tracks grain and oilseed trading volumes in North Karnataka market yards."
+                },
+                {
+                    "website": "Karnataka Tourism",
+                    "url": "https://karnatakatourism.org",
+                    "data_type": "Tourism statistics, heritage destination bookings, and event guidelines",
+                    "relevance": "Monitors holiday tourist travel in Mysuru, Hampi, and coastal Karnataka."
+                }
+            ],
+            "cultural_sentiment": "Positive",
+            "business_sentiment": "Positive",
+            "harvesting_sentiment": "Neutral",
+            "confidence_score": 0.83,
+            "evidence": [
+                "Strong urban and semi-urban retail demand for Ellu-Bella ingredients and silk textiles.",
+                "Agricultural yields are generally stable, supporting steady consumer demand across regions."
+            ]
+        }
+    ],
+    "methodology": "The study analyzed five South Indian states by examining key commercial regions, seasonal harvest schedules, regional traditions, and market channels. Data from state agricultural marketing boards, e-NAM, AGMARKNET, and tourism portals was evaluated to form sentiment assessments. Each sentiment score is anchored on observable historical economic patterns, agricultural harvesting cycles, and seasonal retail surges preceding the 2027 festival.",
+    "overall_summary": "The outlook for Sankranthi/Pongal 2027 across South India is positive for cultural engagement and consumer retail. Tamil Nadu, Andhra Pradesh, and Telangana lead in market volume due to high consumer spending in textiles, jewellery, sweet confectionery, and agricultural trade. Tamil Nadu and Andhra Pradesh demonstrate strong harvesting indicators linked to Samba paddy and delta crops. Kerala shows strong pilgrimage-led travel sentiment surrounding Sabarimala Makaravilakku, alongside stable commercial activity. Karnataka maintains positive consumer business sentiment, supported by traditional Ellu-Bella commodity trading and urban retail spending in Bengaluru and Mysuru.",
+    "limitations": [
+        "Analysis relies on historical seasonality, structural trade practices, and public agricultural data as of late 2026.",
+        "Unforeseen late-season weather anomalies (such as delayed northeast monsoons) could impact final crop yields.",
+        "Macroeconomic fluctuations, localized inflationary pressure, or fuel price changes may alter final retail sales volumes.",
+        "Data from search engines or internet interest trends were excluded as direct indicators of confirmed retail revenue."
+    ]
+}
